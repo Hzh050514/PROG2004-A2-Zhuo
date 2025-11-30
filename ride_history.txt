@@ -1,0 +1,5 @@
+Daniel Kim,29,Male,V501,true
+Sarah Park,26,Female,V502,false
+Kevin Lee,31,Male,V503,true
+Jessica Yang,24,Female,V504,false
+Brian Wu,27,Male,V505,true
